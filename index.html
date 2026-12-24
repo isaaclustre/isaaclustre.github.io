@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isaac Lustre | Data projects</title>
+  <meta name="description" content="Data analysis projects by Isaac Lustre, an Applied &amp; Computational Mathematics graduate from USC.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='12' fill='%23235f57'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="site-header wrap">
+    <a class="name" href="#top" id="top">Isaac Lustre</a>
+    <nav aria-label="Main">
+      <a class="in-page" href="#projects">Projects</a>
+      <a class="in-page" href="#about">About</a>
+      <a href="files/Isaac_Lustre_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://www.linkedin.com/in/isaac-lustre-548a71318/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro wrap">
+      <h1>I use SQL, Python and statistics to answer practical questions with data.</h1>
+      <p>I’m Isaac, an Applied &amp; Computational Mathematics graduate from USC, looking for data analyst and data scientist roles.</p>
+    </section>
+
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <!-- To add a project, copy one <article> block and change its contents.
+           The picture links to the live version; .links holds the text links. -->
+
+      <article class="project">
+        <a class="shot" href="https://isaaclustre.github.io/forecasting-citi-bike-demand/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="images/citi-bike.jpg" alt="" width="1800" height="968" style="object-position: left top">
+        </a>
+        <div class="text">
+          <h3>Forecasting Citi Bike demand</h3>
+          <p>How many bikes should each station start the hour with? Uses 199 million trips throughout New York to forecast hourly shortfalls. Tunes and compares statistical and machine learning models, then uses the best one to forecast stocking plans by station, hour and weather. The chosen model had 3.1% lower pinball loss than the historical baseline on unseen 2026 data.</p>
+          <p class="tools">PostgreSQL, Python, Machine Learning, LightGBM, Tableau</p>
+          <p class="links">
+            <a href="https://isaaclustre.github.io/forecasting-citi-bike-demand/" target="_blank" rel="noopener">Interactive map</a>
+            <a href="https://public.tableau.com/app/profile/isaac.lustre/viz/CitiBikeStationDemandPlanner/Dashboard#1" target="_blank" rel="noopener">Tableau dashboard</a>
+            <a href="https://github.com/isaaclustre/forecasting-citi-bike-demand" target="_blank" rel="noopener" aria-label="GitHub repository: Citi Bike demand">GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://public.tableau.com/app/profile/isaac.lustre/viz/DoesAdvertisingCreateProfitACriteoIncrementalityAnalysis_/Decision" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="images/criteo.jpg" alt="" width="1196" height="1092" loading="lazy">
+        </a>
+        <div class="text">
+          <h3>Does advertising create customers?</h3>
+          <p>An A/B test analysis of 14 million users in Criteo’s advertising data. The ads raised the purchase rate by 59% relative to the held-out group, and the campaign paid for itself in 196 of the 245 cost and profit scenarios tested.</p>
+          <p class="tools">PostgreSQL, Python, A/B Testing, Tableau</p>
+          <p class="links">
+            <a href="https://public.tableau.com/app/profile/isaac.lustre/viz/DoesAdvertisingCreateProfitACriteoIncrementalityAnalysis_/Decision" target="_blank" rel="noopener">Tableau dashboard</a>
+            <a href="https://github.com/isaaclustre/criteo-analysis" target="_blank" rel="noopener" aria-label="GitHub repository: Criteo advertising">GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://isaaclustre.github.io/predicting-realized-volatility/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="images/volatility.jpg" alt="" width="1600" height="1397" loading="lazy">
+        </a>
+        <div class="text">
+          <h3>Predicting market volatility</h3>
+          <p>Can machine learning beat the standard regression models for forecasting volatility? Fits 14 models over 24 ETFs across 165 months of unseen data. Compares regularized regressions, tree ensembles and econometric baselines using RMSE and QLIKE, with walk-forward validation for fitting and tuning. Simple linear models, fit separately to each ETF, matched or beat more complex ones.</p>
+          <p class="tools">Python, LightGBM, Regularized Regression</p>
+          <p class="links">
+            <a href="https://isaaclustre.github.io/predicting-realized-volatility/" target="_blank" rel="noopener">Project website</a>
+            <a href="https://github.com/isaaclustre/predicting-realized-volatility" target="_blank" rel="noopener" aria-label="GitHub repository: market volatility">GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://isaaclustre.github.io/lol-worlds-analysis/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="images/lol-worlds.jpg" alt="" width="1476" height="1484" loading="lazy">
+        </a>
+        <div class="text">
+          <h3>The most impactful players at Worlds</h3>
+          <p>Who is the most impactful League of Legends player at Worlds? Formulates parameters to evaluate a player’s individual impact, employing both standardization and shrinkage to keep rankings fair. Calculates adjusted win rate above expected to determine who converts their positions into wins.</p>
+          <p class="tools">PostgreSQL, Python</p>
+          <p class="links">
+            <a href="https://isaaclustre.github.io/lol-worlds-analysis/" target="_blank" rel="noopener">Project website</a>
+            <a href="https://github.com/isaaclustre/lol-worlds-analysis" target="_blank" rel="noopener" aria-label="GitHub repository: League of Legends Worlds">GitHub</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 id="about-title">About me</h2>
+        <div class="about-text">
+          <p>I graduated magna cum laude from the University of Southern California in May 2026 with a degree in Applied &amp; Computational Mathematics. I like turning questions into tangible and interpretable outcomes using data and statistical methods.</p>
+          <p>At USC, I was a part of the data staff at the Daily Trojan, where I cleaned datasets and built graphics for the student newspaper.</p>
+          <p class="links">
+            <a href="files/Isaac_Lustre_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a href="https://www.linkedin.com/in/isaac-lustre-548a71318/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/isaaclustre" target="_blank" rel="noopener">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
