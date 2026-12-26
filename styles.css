@@ -115,6 +115,7 @@ h2 + .project { margin-top: 2rem; }
   .project, .about .wrap { grid-template-columns: minmax(0, 1fr); }
   .project { gap: 1.5rem; }
   .in-page { display: none; }
+  .site-header { flex-wrap: wrap; row-gap: .25rem; }
   nav { gap: 1.25rem; }
 }
 
